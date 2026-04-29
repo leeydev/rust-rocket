@@ -1,0 +1,10 @@
+[package]
+name = "rust-rocket"
+version = "0.1.0"
+edition = "2021"
+description = "Rocket web framework"
+
+[dependencies]
+actix-web = "4.4.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
